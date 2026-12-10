@@ -69,7 +69,7 @@ function Hero() {
           animate={{ opacity: 1 }}
           transition={{ delay: 0.3, duration: 0.45 }}
         >
-          Cost Engineer • Software Engineer • AI Engineer
+          Software Engineer • Cost Engineer • MSc AI Candidate
         </motion.p>
 
         <motion.div
