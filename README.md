@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Bader Altalhi
 
-### Cost Engineer • Software Engineer • AI Engineer
+### Software Engineer • Cost Engineer • MSc AI Candidate
 
 Building software, engineering solutions, and data-driven systems that solve real-world problems.
 
