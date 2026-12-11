@@ -39,7 +39,7 @@ const socialLinks = [
   },
   {
     label: "LinkedIn",
-    href: "https://www.linkedin.com/in/bader-altalhi-273a84276",
+    href: "https://www.linkedin.com/in/baderaltalhi",
     icon: LinkedInIcon,
   },
 ];
